@@ -7,7 +7,6 @@ StrikingClock
 Initialize the instance of StrikingClock.
 
 #### Params
-
 - **Object** `files`: An object following the patern below:
     ```js
     {
@@ -35,7 +34,6 @@ If a sound path is found at the current time, it will
 be played.
 
 #### Params
-
 - **String** `An`: optional time param to play the sound for a given time.
 
 #### Return
@@ -46,7 +44,6 @@ Play a specific file. This uses the `play` command by default.
 If needed, can be overridden using `StrikingClock.prototype.play = ...`
 
 #### Params
-
 - **String** `file`: The file path.
 - **Number** `repeat`: How many times to repeat the sound.
 
